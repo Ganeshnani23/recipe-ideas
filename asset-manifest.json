@@ -1,0 +1,15 @@
+{
+  "files": {
+    "main.css": "/recipe-ideas/static/css/main.4a85b680.css",
+    "main.js": "/recipe-ideas/static/js/main.c8d7f9bf.js",
+    "static/js/453.d6b764a3.chunk.js": "/recipe-ideas/static/js/453.d6b764a3.chunk.js",
+    "index.html": "/recipe-ideas/index.html",
+    "main.4a85b680.css.map": "/recipe-ideas/static/css/main.4a85b680.css.map",
+    "main.c8d7f9bf.js.map": "/recipe-ideas/static/js/main.c8d7f9bf.js.map",
+    "453.d6b764a3.chunk.js.map": "/recipe-ideas/static/js/453.d6b764a3.chunk.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.4a85b680.css",
+    "static/js/main.c8d7f9bf.js"
+  ]
+}
